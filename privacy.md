@@ -60,7 +60,7 @@ The app isn't directed at children.
 
 ## Your rights
 
-Under the GDPR and similar laws, you have rights over your personal data: to access it, correct it, delete it and get a copy of it. Because I don't hold any of your data, there's nothing for me to hand over or erase: it's all on your device and in your iCloud account, where you control it. For data held by the services listed above, contact them directly. You can also complain to your data protection authority (in Spain, the [AEPD](https://www.aepd.es)).
+Under the GDPR and similar laws, you have rights over your personal data: to access it, correct it, delete it and get a copy of it. Because I don't hold any of your data, there's nothing for me to hand over or erase: it's all on your device and in your iCloud account, where you control it. For data held by the services listed above, contact them directly. You can also complain to the data protection authority of the country where you live, or to the one in Austria, where I'm based: the [Datenschutzbehörde](https://www.dsb.gv.at).
 
 ## Changes to this policy
 
@@ -131,7 +131,7 @@ La app no está dirigida a menores.
 
 ## Tus derechos
 
-El RGPD y otras leyes parecidas te dan derechos sobre tus datos personales: acceder a ellos, corregirlos, borrarlos y obtener una copia. Como no tengo ninguno de tus datos, no hay nada que pueda entregarte o borrar: todo está en tu dispositivo y en tu cuenta de iCloud, bajo tu control. Para los datos que tengan los servicios de la lista anterior, contacta directamente con ellos. También puedes presentar una reclamación ante la autoridad de protección de datos (en España, la [AEPD](https://www.aepd.es)).
+El RGPD y otras leyes parecidas te dan derechos sobre tus datos personales: acceder a ellos, corregirlos, borrarlos y obtener una copia. Como no tengo ninguno de tus datos, no hay nada que pueda entregarte o borrar: todo está en tu dispositivo y en tu cuenta de iCloud, bajo tu control. Para los datos que tengan los servicios de la lista anterior, contacta directamente con ellos. También puedes presentar una reclamación ante la autoridad de protección de datos del país donde vives, o ante la de Austria, donde resido: la [Datenschutzbehörde](https://www.dsb.gv.at).
 
 ## Cambios en esta política
 
