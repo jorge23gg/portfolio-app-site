@@ -3,11 +3,11 @@ title: Privacy Policy
 permalink: /privacy/
 ---
 
-# Privacy Policy — Portfolio
+# Privacy Policy — Moonfolio
 
 *Last updated: 17 December 2026* · [Versión en español](#es)
 
-Portfolio is an iPhone app for tracking an investment portfolio, made by [YOUR NAME], an individual developer ("I", "me"). This policy explains what happens to your data when you use the app and its widget.
+Moonfolio is an iPhone app for tracking an investment portfolio, made by [YOUR NAME], an individual developer ("I", "me"). This policy explains what happens to your data when you use the app and its widget.
 
 ## In short
 
@@ -74,11 +74,11 @@ If this policy changes, I'll update this page and the date at the top. If a chan
 
 <a id="es"></a>
 
-# Política de privacidad — Portfolio
+# Política de privacidad — Moonfolio
 
 *Última actualización: 17 de diciembre de 2026*
 
-Portfolio es una app de iPhone para seguir una cartera de inversiones, creada por [TU NOMBRE], desarrollador particular ("yo"). Esta política explica qué pasa con tus datos cuando usas la app y su widget.
+Moonfolio es una app de iPhone para seguir una cartera de inversiones, creada por [TU NOMBRE], desarrollador particular ("yo"). Esta política explica qué pasa con tus datos cuando usas la app y su widget.
 
 ## En resumen
 

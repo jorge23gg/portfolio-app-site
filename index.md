@@ -1,8 +1,8 @@
 ---
-title: Portfolio
+title: Moonfolio
 ---
 
-# Portfolio
+# Moonfolio
 
 An iPhone app to track your investment portfolio: positions, gains, performance and limits, with prices updated automatically.
 

@@ -3,7 +3,7 @@ title: Support
 permalink: /support/
 ---
 
-# Support — Portfolio
+# Support — Moonfolio
 
 [Versión en español](#es)
 
@@ -26,7 +26,7 @@ See also the [privacy policy](../privacy/).
 
 <a id="es"></a>
 
-# Soporte — Portfolio
+# Soporte — Moonfolio
 
 Para dudas, problemas o sugerencias, escribe a **[TU CORREO DE CONTACTO]**.
 
