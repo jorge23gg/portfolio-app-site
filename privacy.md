@@ -68,7 +68,7 @@ If this policy changes, I'll update this page and the date at the top. If a chan
 
 ## Contact
 
-[YOUR CONTACT EMAIL]
+moonfolio.support@gmail.com
 
 ---
 
@@ -139,4 +139,4 @@ Si esta política cambia, actualizaré esta página y la fecha del principio. Si
 
 ## Contacto
 
-[TU CORREO DE CONTACTO]
+moonfolio.support@gmail.com

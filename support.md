@@ -7,7 +7,7 @@ permalink: /support/
 
 [Versión en español](#es)
 
-For questions, problems or suggestions, write to **[YOUR CONTACT EMAIL]**.
+For questions, problems or suggestions, write to **moonfolio.support@gmail.com**.
 
 To help me answer quickly, please include:
 
@@ -28,7 +28,7 @@ See also the [privacy policy](../privacy/).
 
 # Soporte — Moonfolio
 
-Para dudas, problemas o sugerencias, escribe a **[TU CORREO DE CONTACTO]**.
+Para dudas, problemas o sugerencias, escribe a **moonfolio.support@gmail.com**.
 
 Para que pueda responderte rápido, incluye:
 
