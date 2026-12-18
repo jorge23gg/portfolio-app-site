@@ -36,3 +36,38 @@ Un'app per iPhone per monitorare il tuo portafoglio di investimenti: posizioni, 
 
 - [Informativa sulla privacy](./privacy/#it)
 - [Supporto](./support/#it)
+
+---
+
+Uma app para iPhone para acompanhar a sua carteira de investimentos: posições, ganhos, rentabilidade e limites, com preços atualizados automaticamente.
+
+- [Política de privacidade](./privacy/#pt)
+- [Suporte](./support/#pt)
+
+---
+
+iPhone-app a befektetési portfólió követésére: pozíciók, nyereség, teljesítmény és limitek, automatikusan frissülő árfolyamokkal.
+
+- [Adatvédelmi irányelvek](./privacy/#hu)
+- [Támogatás](./support/#hu)
+
+---
+
+Aplikace pro iPhone ke sledování vašeho investičního portfolia: pozice, zisky, výkonnost a limity, s automaticky aktualizovanými cenami.
+
+- [Zásady ochrany osobních údajů](./privacy/#cs)
+- [Podpora](./support/#cs)
+
+---
+
+Apka pre iPhone na sledovanie vášho investičného portfólia: pozície, zisky, výkonnosť a limity, s automaticky aktualizovanými cenami.
+
+- [Zásady ochrany súkromia](./privacy/#sk)
+- [Podpora](./support/#sk)
+
+---
+
+Aplikacja na iPhone’a do śledzenia portfela inwestycyjnego: pozycje, zyski, wyniki i limity, z automatycznie aktualizowanymi cenami.
+
+- [Polityka prywatności](./privacy/#pl)
+- [Pomoc](./support/#pl)

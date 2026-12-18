@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Privacy Policy — Moonfolio
 
-*Last updated: 17 December 2026* · [Deutsch](#de) · [Español](#es) · [Français](#fr) · [Italiano](#it)
+*Last updated: 17 December 2026* · [Deutsch](#de) · [Español](#es) · [Français](#fr) · [Italiano](#it) · [Português](#pt) · [Magyar](#hu) · [Čeština](#cs) · [Slovenčina](#sk) · [Polski](#pl)
 
 Moonfolio is an iPhone app for tracking an investment portfolio, made by Jorge Garmendia Gutierrez, an individual developer ("I", "me"). This policy explains what happens to your data when you use the app and its widget.
 
@@ -351,5 +351,360 @@ In base al GDPR e a leggi analoghe, hai dei diritti sui tuoi dati personali: acc
 Se questa informativa cambia, aggiornerò questa pagina e la data in alto. Se una modifica è importante, la segnalerò anche nelle note di rilascio dell'app.
 
 ## Contatti
+
+moonfolio.support@gmail.com
+
+---
+
+<a id="pt"></a>
+
+# Política de privacidade — Moonfolio
+
+*Última atualização: 17 de dezembro de 2026*
+
+O Moonfolio é uma app para iPhone para acompanhar uma carteira de investimentos, criada por Jorge Garmendia Gutierrez, um programador individual («eu»). Esta política explica o que acontece aos seus dados quando usa a app e o respetivo widget.
+
+## Em resumo
+
+- Não é preciso criar nenhuma conta, e a app não tem anúncios, análises nem rastreio.
+- Não tenho nenhum servidor. As suas operações, posições, montantes e chaves nunca chegam até mim.
+- A sua carteira é guardada no seu dispositivo. Se ativar a sincronização com o iCloud, também é guardada na sua própria conta iCloud.
+- Para mostrar preços, a app pede cotações a serviços públicos de dados de mercado. Esses pedidos contêm símbolos, nunca quantidades nem montantes.
+
+## O que a app guarda, e onde
+
+- **A sua carteira** (posições, operações, contas de liquidez, limites e definições) é guardada no seu dispositivo.
+- **Sincronização com o iCloud (opcional).** Quando está ativada, a sua carteira também é guardada na sua base de dados privada do iCloud, e três definições (moeda base, limite por posição e taxa de imposto) são guardadas no armazenamento chave-valor do iCloud. A Apple guarda estes dados na sua Conta Apple. Não tenho acesso a eles. Aplica-se a [política de privacidade da Apple](https://www.apple.com/legal/privacy/).
+- **As chaves API e os tokens** da EODHD, CoinGecko, Trading 212 e Interactive Brokers são guardados no Porta-chaves do seu dispositivo. Não são sincronizados com o iCloud e só são enviados ao serviço a que pertencem.
+- **O widget** lê um resumo da sua carteira a partir de um contentor no seu dispositivo que partilha com a app.
+- **As cópias de segurança** só são criadas quando exporta uma, e são guardadas onde escolher. Uma cópia de segurança é um ficheiro JSON simples com toda a sua carteira, por isso guarde-a num local seguro.
+
+## Serviços a que a app se liga
+
+A app liga-se diretamente do seu dispositivo a estes serviços. Nada passa por um servidor meu.
+
+| Serviço | Quando | O que a app envia |
+|---|---|---|
+| Yahoo Finance | Preços, histórico de preços, desdobramentos de ações e pesquisa de ações, ETF e fundos | Símbolos e o texto que escreve na pesquisa |
+| EODHD | Apenas se a escolher como fonte de preços | Símbolos e a sua chave da EODHD |
+| CoinGecko | Preços e pesquisa de criptomoedas | Identificadores das criptomoedas, moedas, o texto que escreve na pesquisa e a sua chave, se tiver adicionado uma |
+| Frankfurter (taxas do Banco Central Europeu) | Taxas de câmbio | Códigos de moeda e datas |
+| OpenFIGI | Ao importar um ficheiro de uma corretora | Os ISIN desse ficheiro |
+| Trading 212 | Apenas se ligar a sua conta | A sua chave API e o segredo. A app descarrega os seus relatórios de transações. |
+| Interactive Brokers | Apenas se ligar a sua conta | O seu token Flex e o Query ID. A app descarrega o seu extrato Flex. |
+
+Como qualquer site, estes serviços veem o endereço IP do seu dispositivo e podem registar os pedidos de acordo com as respetivas políticas de privacidade. A app nunca lhes envia o seu nome, o seu endereço de e-mail nem qualquer identificador do dispositivo. Os dados que a app descarrega da sua corretora são guardados apenas como descrito acima.
+
+## O que não faço
+
+- Não recolho, não vendo nem partilho os seus dados.
+- Não uso ferramentas de publicidade, análise ou rastreio, nem qualquer código de terceiros que envie dados a quem o criou.
+- Não associo os seus dados à sua identidade e não o rastreio em apps ou sites de outras empresas.
+
+Se tiver ativado «Partilhar com programadores» nas definições do iOS, a Apple pode enviar-me relatórios de falhas e estatísticas de utilização anónimos. A Apple controla essa partilha, e pode desativá-la em Definições → Privacidade e segurança → Análise e melhorias.
+
+## As suas opções
+
+- **Apague dados na app** apagando posições ou operações. Apagar a app remove tudo o que ela guardou no seu dispositivo.
+- **Desative a sincronização com o iCloud** nas Definições da app. Para apagar os dados que já estão no iCloud, aceda a Definições do iOS → [o seu nome] → iCloud → Gerir armazenamento da conta.
+- **Remova uma chave API** limpando o respetivo campo nas Definições da app.
+
+## Crianças
+
+A app não se destina a crianças.
+
+## Os seus direitos
+
+Ao abrigo do RGPD e de leis semelhantes, tem direitos sobre os seus dados pessoais: aceder a eles, corrigi-los, apagá-los e obter uma cópia. Como não detenho nenhum dos seus dados, não tenho nada para entregar nem apagar: está tudo no seu dispositivo e na sua conta iCloud, sob o seu controlo. Para os dados detidos pelos serviços indicados acima, contacte-os diretamente. Também pode apresentar uma reclamação à autoridade de proteção de dados do país onde vive, ou à da Áustria, onde estou sediado: a [Datenschutzbehörde](https://www.dsb.gv.at) (autoridade austríaca de proteção de dados).
+
+## Alterações a esta política
+
+Se esta política mudar, atualizarei esta página e a data no topo. Se uma alteração for importante, também a mencionarei nas notas de versão da app.
+
+## Contacto
+
+moonfolio.support@gmail.com
+
+---
+
+<a id="hu"></a>
+
+# Adatvédelmi irányelvek — Moonfolio
+
+*Utolsó frissítés: 2026. december 17.*
+
+A Moonfolio egy befektetési portfólió követésére szolgáló iPhone-app, amelyet Jorge Garmendia Gutierrez, egyéni fejlesztő („én”) készített. Ez a szabályzat elmagyarázza, mi történik az adataival, amikor az appot és annak widgetjét használja.
+
+## Röviden
+
+- Nem kell fiókot létrehoznia, és az appban nincs reklám, analitika vagy követés.
+- Nem üzemeltetek szervert. Az Ön tranzakciói, pozíciói, összegei és kulcsai soha nem jutnak el hozzám.
+- A portfóliója az Ön eszközén tárolódik. Ha bekapcsolja az iCloud-szinkronizálást, a saját iCloud-fiókjában is.
+- Az árfolyamok megjelenítéséhez az app nyilvános piaci adatszolgáltatásoktól kér le jegyzéseket. Ezek a kérések szimbólumokat tartalmaznak, mennyiségeket vagy összegeket soha.
+
+## Mit tárol az app, és hol
+
+- **Az Ön portfóliója** (pozíciók, tranzakciók, pénzszámlák, limitek és beállítások) az Ön eszközén tárolódik.
+- **iCloud-szinkronizálás (nem kötelező).** Ha be van kapcsolva, a portfóliója az Ön privát iCloud-adatbázisában is tárolódik, három beállítás (alapdeviza, pozíciókorlát és adókulcs) pedig az iCloud kulcs-érték tárolójában. Ezeket az adatokat az Apple az Ön Apple-fiókja alatt őrzi. Nekem nincs hozzáférésem. Az [Apple adatvédelmi szabályzata](https://www.apple.com/legal/privacy/) érvényes rájuk.
+- **Az API-kulcsok és tokenek** (EODHD, CoinGecko, Trading 212 és Interactive Brokers) az eszköze Kulcskarikájában tárolódnak. Nem szinkronizálódnak az iCloudba, és csak ahhoz a szolgáltatáshoz kerülnek elküldésre, amelyhez tartoznak.
+- **A widget** a portfólió összesítését egy olyan, az eszközén lévő tárolóból olvassa, amelyet az appal közösen használ.
+- **Biztonsági mentés** csak akkor készül, ha Ön exportál egyet, és oda kerül, ahová Ön menti. A mentés egy egyszerű JSON-fájl a teljes portfóliójával, ezért tartsa biztonságos helyen.
+
+## Szolgáltatások, amelyekhez az app csatlakozik
+
+Az app közvetlenül az Ön eszközéről csatlakozik ezekhez a szolgáltatásokhoz. Semmi sem halad át az én szerveremen.
+
+| Szolgáltatás | Mikor | Mit küld az app |
+|---|---|---|
+| Yahoo Finance | Árfolyamok, árfolyam-előzmények, részvénysplitek, valamint részvények, ETF-ek és alapok keresése | Szimbólumok és a keresőbe beírt szöveg |
+| EODHD | Csak ha ezt választja árfolyamforrásként | Szimbólumok és az Ön EODHD-kulcsa |
+| CoinGecko | Kriptoárfolyamok és kriptokeresés | Coin-azonosítók, pénznemek, a keresőbe beírt szöveg, valamint az Ön kulcsa, ha megadott egyet |
+| Frankfurter (az Európai Központi Bank árfolyamai) | Devizaárfolyamok | Pénznemkódok és dátumok |
+| OpenFIGI | Brókertől származó fájl importálása | A fájlban szereplő ISIN-ek |
+| Trading 212 | Csak ha összekapcsolja a számláját | Az Ön API-kulcsa és titkos kulcsa. Az app letölti a tranzakciós jelentéseit. |
+| Interactive Brokers | Csak ha összekapcsolja a számláját | Az Ön Flex tokenje és Query ID-ja. Az app letölti a Flex kivonatát. |
+
+Mint bármely weboldal, ezek a szolgáltatások is látják az eszköze IP-címét, és saját adatvédelmi szabályzatuk szerint naplózhatják a kéréseket. Az app soha nem küldi el nekik az Ön nevét, e-mail-címét vagy bármilyen eszközazonosítót. A brókerétől letöltött adatokat az app csak a fent leírt módon tárolja.
+
+## Amit nem teszek
+
+- Nem gyűjtöm, nem adom el és nem osztom meg az adatait.
+- Nem használok reklám-, analitikai vagy követőeszközöket, sem olyan harmadik féltől származó kódot, amely adatokat küld a készítőjének.
+- Nem kapcsolom össze az adatait az Ön személyazonosságával, és nem követem Önt más cégek appjaiban vagy weboldalain.
+
+Ha az iOS beállításaiban bekapcsolta a „Megosztás az appfejlesztőkkel” lehetőséget, az Apple névtelen összeomlási jelentéseket és használati statisztikákat küldhet nekem. Ezt a megosztást az Apple szabályozza, és Ön kikapcsolhatja a Beállítások → Adatvédelem és biztonság → Elemzés és fejlesztések menüpontban.
+
+## Az Ön lehetőségei
+
+- **Adatok törlése az appban** a pozíciók vagy tranzakciók törlésével. Az app törlése mindent eltávolít, amit az eszközén tárolt.
+- **Az iCloud-szinkronizálás kikapcsolása** az app beállításaiban. Az iCloudban már meglévő adatok törléséhez nyissa meg az iOS Beállítások → [az Ön neve] → iCloud → Fióktárhely kezelése menüpontot.
+- **API-kulcs eltávolítása** a mezője kiürítésével az app beállításaiban.
+
+## Gyermekek
+
+Az app nem gyermekeknek szól.
+
+## Az Ön jogai
+
+A GDPR (általános adatvédelmi rendelet) és hasonló jogszabályok alapján Önt jogok illetik meg személyes adataival kapcsolatban: hozzáférhet hozzájuk, helyesbítheti és törölheti őket, és másolatot kérhet róluk. Mivel én semmilyen adatát nem tárolom, nincs mit átadnom vagy törölnöm: minden az Ön eszközén és iCloud-fiókjában van, ahol Ön rendelkezik felettük. A fent felsorolt szolgáltatásoknál tárolt adatok ügyében forduljon közvetlenül hozzájuk. Panaszt tehet a lakóhelye szerinti ország adatvédelmi hatóságánál, vagy Ausztriában, ahol székhelyem van, a [Datenschutzbehörde](https://www.dsb.gv.at) (osztrák adatvédelmi hatóság) előtt.
+
+## A szabályzat módosítása
+
+Ha ez a szabályzat megváltozik, frissítem ezt az oldalt és a fenti dátumot. Ha a változás jelentős, az app kiadási megjegyzéseiben is megemlítem.
+
+## Kapcsolat
+
+moonfolio.support@gmail.com
+
+---
+
+<a id="cs"></a>
+
+# Zásady ochrany osobních údajů – Moonfolio
+
+*Poslední aktualizace: 17. prosince 2026*
+
+Moonfolio je aplikace pro iPhone ke sledování investičního portfolia, kterou vytvořil Jorge Garmendia Gutierrez, samostatný vývojář („já“, „mě“). Tyto zásady vysvětlují, co se děje s vašimi daty, když používáte aplikaci a její widget.
+
+## Ve zkratce
+
+- Nemusíte si zakládat žádný účet a aplikace neobsahuje žádné reklamy, analytiku ani sledování.
+- Neprovozuji žádný server. Vaše obchody, pozice, částky a klíče se ke mně nikdy nedostanou.
+- Vaše portfolio je uloženo ve vašem zařízení. Pokud zapnete synchronizaci s iCloudem, je uloženo také ve vašem vlastním účtu iCloud.
+- Kvůli zobrazení cen se aplikace dotazuje veřejných služeb s tržními daty na kotace. Tyto dotazy obsahují symboly, nikdy množství ani částky.
+
+## Co aplikace ukládá a kam
+
+- **Vaše portfolio** (pozice, obchody, hotovostní účty, limity a nastavení) je uloženo ve vašem zařízení.
+- **Synchronizace s iCloudem (volitelná).** Když je zapnutá, vaše portfolio se ukládá také do vaší soukromé databáze na iCloudu a tři nastavení (základní měna, limit na pozici a daňová sazba) se ukládají do úložiště klíčů a hodnot na iCloudu. Apple tato data uchovává pod vaším Apple účtem. Já k nim nemám přístup. Platí [zásady ochrany osobních údajů společnosti Apple](https://www.apple.com/legal/privacy/).
+- **API klíče a tokeny** pro EODHD, CoinGecko, Trading 212 a Interactive Brokers jsou uloženy v Klíčence vašeho zařízení. Nesynchronizují se na iCloud a odesílají se pouze službě, ke které patří.
+- **Widget** čte souhrn vašeho portfolia z kontejneru ve vašem zařízení, který sdílí s aplikací.
+- **Zálohy** se vytvářejí jen tehdy, když nějakou exportujete, a ukládají se tam, kam zvolíte. Záloha je obyčejný soubor JSON s celým vaším portfoliem, proto ji uchovávejte na bezpečném místě.
+
+## Služby, ke kterým se aplikace připojuje
+
+Aplikace se k těmto službám připojuje přímo z vašeho zařízení. Nic neprochází žádným mým serverem.
+
+| Služba | Kdy | Co aplikace odesílá |
+|---|---|---|
+| Yahoo Finance | Ceny, historie cen, splity akcií a vyhledávání akcií, ETF a fondů | Symboly a text, který zadáte do vyhledávání |
+| EODHD | Pouze pokud ji zvolíte jako zdroj cen | Symboly a váš klíč EODHD |
+| CoinGecko | Ceny kryptoměn a vyhledávání kryptoměn | Identifikátory kryptoměn, měny, text, který zadáte do vyhledávání, a váš klíč, pokud jste ho přidali |
+| Frankfurter (kurzy Evropské centrální banky) | Směnné kurzy | Kódy měn a data |
+| OpenFIGI | Import souboru od brokera | Kódy ISIN v daném souboru |
+| Trading 212 | Pouze pokud připojíte svůj účet | Váš API klíč a secret. Aplikace stahuje vaše výkazy transakcí. |
+| Interactive Brokers | Pouze pokud připojíte svůj účet | Váš Flex token a Query ID. Aplikace stahuje váš Flex výpis. |
+
+Jako každý web i tyto služby vidí IP adresu vašeho zařízení a mohou dotazy zaznamenávat podle svých vlastních zásad ochrany osobních údajů. Aplikace jim nikdy neodesílá vaše jméno, e-mailovou adresu ani žádný identifikátor zařízení. Data, která aplikace stáhne od vašeho brokera, se ukládají pouze tak, jak je popsáno výše.
+
+## Co nedělám
+
+- Neshromažďuji, neprodávám ani nesdílím vaše data.
+- Nepoužívám reklamní, analytické ani sledovací nástroje ani žádný kód třetích stran, který odesílá data svému tvůrci.
+- Nepropojuji vaše data s vaší identitou a nesleduji vás napříč aplikacemi a weby jiných společností.
+
+Pokud jste v nastavení iOS zapnuli „Sdílet s vývojáři aplikací“, může mi Apple posílat anonymní hlášení o pádech a statistiky používání. Toto sdílení řídí Apple a můžete ho vypnout v Nastavení → Soukromí a zabezpečení → Analýza a vylepšení.
+
+## Vaše možnosti
+
+- **Smažte data v aplikaci** smazáním pozic nebo obchodů. Smazáním aplikace odstraníte vše, co uložila ve vašem zařízení.
+- **Vypněte synchronizaci s iCloudem** v Nastavení aplikace. Chcete-li smazat data, která už jsou na iCloudu, přejděte do Nastavení iOS → [vaše jméno] → iCloud → Spravovat úložiště účtu.
+- **Odstraňte API klíč** vymazáním jeho pole v Nastavení aplikace.
+
+## Děti
+
+Aplikace není určena dětem.
+
+## Vaše práva
+
+Podle obecného nařízení o ochraně osobních údajů (GDPR) a podobných předpisů máte práva ke svým osobním údajům: právo na přístup k nim, na jejich opravu, výmaz a získání jejich kopie. Protože u sebe nemám žádná vaše data, nemám vám co předat ani vymazat: vše je ve vašem zařízení a ve vašem účtu iCloud, kde je máte pod kontrolou. Ohledně dat, která uchovávají výše uvedené služby, se obracejte přímo na ně. Stížnost můžete podat také u dozorového úřadu pro ochranu osobních údajů v zemi, kde žijete, nebo u úřadu v Rakousku, kde působím: [Datenschutzbehörde](https://www.dsb.gv.at) (rakouský Úřad pro ochranu osobních údajů).
+
+## Změny těchto zásad
+
+Pokud se tyto zásady změní, aktualizuji tuto stránku a datum nahoře. Pokud bude změna důležitá, zmíním ji také v poznámkách k vydání aplikace.
+
+## Kontakt
+
+moonfolio.support@gmail.com
+
+---
+
+<a id="sk"></a>
+
+# Zásady ochrany súkromia – Moonfolio
+
+*Posledná aktualizácia: 17. decembra 2026*
+
+Moonfolio je apka pre iPhone na sledovanie investičného portfólia, ktorú vytvoril Jorge Garmendia Gutierrez, samostatný vývojár („ja“). Tieto zásady vysvetľujú, čo sa deje s vašimi údajmi, keď používate apku a jej widget.
+
+## Stručne
+
+- Nemusíte si vytvárať žiadny účet a apka nemá reklamy, analytiku ani sledovanie.
+- Neprevádzkujem žiadny server. Vaše transakcie, pozície, sumy a kľúče sa ku mne nikdy nedostanú.
+- Vaše portfólio sa uchováva vo vašom zariadení. Ak zapnete synchronizáciu s iCloudom, uchováva sa aj vo vašom vlastnom účte iCloud.
+- Na zobrazenie cien apka žiada o kotácie verejné služby s trhovými údajmi. Tieto požiadavky obsahujú symboly, nikdy nie počty kusov ani sumy.
+
+## Čo apka ukladá a kde
+
+- **Vaše portfólio** (pozície, transakcie, hotovostné účty, limity a nastavenia) sa ukladá vo vašom zariadení.
+- **Synchronizácia s iCloudom (voliteľná).** Keď je zapnutá, vaše portfólio sa ukladá aj vo vašej súkromnej databáze iCloud a tri nastavenia (základná mena, strop pozície a sadzba dane) sa ukladajú v úložisku kľúčov a hodnôt iCloudu. Apple tieto údaje uchováva pod vaším Apple účtom. Nemám k nim prístup. Platia [zásady ochrany súkromia spoločnosti Apple](https://www.apple.com/legal/privacy/).
+- **API kľúče a tokeny** pre EODHD, CoinGecko, Trading 212 a Interactive Brokers sa uchovávajú v Kľúčenke vášho zariadenia. Nesynchronizujú sa s iCloudom a odosielajú sa iba službe, ku ktorej patria.
+- **Widget** číta súhrn vášho portfólia z kontajnera vo vašom zariadení, ktorý zdieľa s apkou.
+- **Zálohy** sa vytvárajú iba vtedy, keď nejakú exportujete, a ukladajú sa tam, kam si zvolíte. Záloha je obyčajný súbor JSON s celým vaším portfóliom, preto ju uchovávajte na bezpečnom mieste.
+
+## Služby, ku ktorým sa apka pripája
+
+Apka sa k týmto službám pripája priamo z vášho zariadenia. Nič neprechádza cez žiadny môj server.
+
+| Služba | Kedy | Čo apka odosiela |
+|---|---|---|
+| Yahoo Finance | Ceny, história cien, splity akcií a vyhľadávanie akcií, ETF a fondov | Symboly a text, ktorý zadáte do vyhľadávania |
+| EODHD | Iba ak si ju zvolíte ako zdroj cien | Symboly a váš kľúč EODHD |
+| CoinGecko | Ceny kryptomien a vyhľadávanie kryptomien | Identifikátory mincí, meny, text, ktorý zadáte do vyhľadávania, a váš kľúč, ak ste ho pridali |
+| Frankfurter (kurzy Európskej centrálnej banky) | Výmenné kurzy | Kódy mien a dátumy |
+| OpenFIGI | Import súboru od brokera | Kódy ISIN v danom súbore |
+| Trading 212 | Iba ak pripojíte svoj účet | Váš API kľúč a secret. Apka stiahne vaše reporty transakcií. |
+| Interactive Brokers | Iba ak pripojíte svoj účet | Váš Flex token a Query ID. Apka stiahne váš Flex výpis. |
+
+Ako každá webová stránka, aj tieto služby vidia IP adresu vášho zariadenia a môžu zaznamenávať požiadavky podľa svojich vlastných zásad ochrany súkromia. Apka im nikdy neodosiela vaše meno, e‑mailovú adresu ani žiadny identifikátor zariadenia. Údaje, ktoré apka stiahne od vášho brokera, sa ukladajú iba tak, ako je opísané vyššie.
+
+## Čo nerobím
+
+- Nezhromažďujem, nepredávam ani nezdieľam vaše údaje.
+- Nepoužívam reklamu, analytické ani sledovacie nástroje ani žiadny kód tretích strán, ktorý odosiela údaje svojmu tvorcovi.
+- Nespájam vaše údaje s vašou identitou a nesledujem vás v apkách ani na webových stránkach iných spoločností.
+
+Ak ste v nastaveniach iOS zapli možnosť „Zdieľať s vývojármi apiek“, Apple mi môže posielať anonymné hlásenia o zlyhaniach a štatistiky používania. Toto zdieľanie riadi Apple a môžete ho vypnúť v Nastaveniach → Súkromie a bezpečnosť → Analýza a vylepšenia.
+
+## Vaše možnosti
+
+- **Vymažte údaje v apke** vymazaním pozícií alebo transakcií. Vymazaním apky sa odstráni všetko, čo uložila vo vašom zariadení.
+- **Vypnite synchronizáciu s iCloudom** v Nastaveniach apky. Ak chcete vymazať údaje, ktoré už sú v iCloude, prejdite do Nastavení iOS → [vaše meno] → iCloud → Spravovať úložisko účtu.
+- **Odstráňte API kľúč** vymazaním jeho poľa v Nastaveniach apky.
+
+## Deti
+
+Apka nie je určená deťom.
+
+## Vaše práva
+
+Podľa všeobecného nariadenia o ochrane údajov (GDPR) a podobných zákonov máte práva týkajúce sa vašich osobných údajov: právo na prístup k nim, ich opravu, vymazanie a získanie ich kópie. Keďže neuchovávam žiadne vaše údaje, nemám vám čo odovzdať ani vymazať: všetko je vo vašom zariadení a vo vašom účte iCloud, kde ich máte pod kontrolou. V prípade údajov, ktoré uchovávajú vyššie uvedené služby, sa obráťte priamo na ne. Sťažnosť môžete podať aj dozornému orgánu pre ochranu údajov v krajine, kde žijete, alebo v Rakúsku, kde sídlim: [Datenschutzbehörde](https://www.dsb.gv.at) (rakúsky úrad na ochranu osobných údajov).
+
+## Zmeny týchto zásad
+
+Ak sa tieto zásady zmenia, aktualizujem túto stránku a dátum v jej hornej časti. Ak pôjde o dôležitú zmenu, uvediem ju aj v poznámkach k vydaniu apky.
+
+## Kontakt
+
+moonfolio.support@gmail.com
+
+---
+
+<a id="pl"></a>
+
+# Polityka prywatności — Moonfolio
+
+*Ostatnia aktualizacja: 17 grudnia 2026*
+
+Moonfolio to aplikacja na iPhone’a do śledzenia portfela inwestycyjnego. Jej twórcą jest Jorge Garmendia Gutierrez, niezależny deweloper („ja”). Niniejsza polityka wyjaśnia, co dzieje się z twoimi danymi, gdy korzystasz z aplikacji i jej widżetu.
+
+## W skrócie
+
+- Nie trzeba zakładać konta, a aplikacja nie zawiera reklam, analityki ani śledzenia.
+- Nie prowadzę żadnego serwera. Twoje transakcje, pozycje, kwoty i klucze nigdy do mnie nie trafiają.
+- Twój portfel jest przechowywany na twoim urządzeniu. Jeśli włączysz synchronizację iCloud, jest on przechowywany również na twoim własnym koncie iCloud.
+- Aby wyświetlać ceny, aplikacja pobiera notowania z publicznych serwisów danych rynkowych. Te zapytania zawierają symbole, nigdy ilości ani kwoty.
+
+## Co aplikacja przechowuje i gdzie
+
+- **Twój portfel** (pozycje, transakcje, konta gotówkowe, limity i ustawienia) jest przechowywany na twoim urządzeniu.
+- **Synchronizacja iCloud (opcjonalna).** Gdy jest włączona, twój portfel jest przechowywany również w twojej prywatnej bazie danych iCloud, a trzy ustawienia (waluta bazowa, limit na pozycję i stawka podatku) w magazynie klucz–wartość iCloud. Apple przechowuje te dane w ramach twojego konta Apple. Nie mam do nich dostępu. Obowiązuje [polityka prywatności Apple](https://www.apple.com/legal/privacy/).
+- **Klucze API i tokeny** do EODHD, CoinGecko, Trading 212 i Interactive Brokers są przechowywane w pęku kluczy na twoim urządzeniu. Nie są synchronizowane z iCloud i są wysyłane wyłącznie do usługi, do której należą.
+- **Widżet** odczytuje podsumowanie twojego portfela z kontenera na twoim urządzeniu, który współdzieli z aplikacją.
+- **Kopie zapasowe** są tworzone tylko wtedy, gdy je eksportujesz, i zapisywane w wybranym przez ciebie miejscu. Kopia zapasowa to zwykły plik JSON z całym twoim portfelem, więc przechowuj ją w bezpiecznym miejscu.
+
+## Usługi, z którymi łączy się aplikacja
+
+Aplikacja łączy się z tymi usługami bezpośrednio z twojego urządzenia. Nic nie przechodzi przez mój serwer.
+
+| Usługa | Kiedy | Co wysyła aplikacja |
+|---|---|---|
+| Yahoo Finance | Ceny, historia cen, splity akcji oraz wyszukiwanie akcji, ETF-ów i funduszy | Symbole oraz tekst wpisany w wyszukiwarce |
+| EODHD | Tylko jeśli wybierzesz ją jako źródło cen | Symbole i twój klucz EODHD |
+| CoinGecko | Ceny kryptowalut i wyszukiwanie kryptowalut | Identyfikatory kryptowalut, waluty, tekst wpisany w wyszukiwarce oraz twój klucz, jeśli go dodasz |
+| Frankfurter (kursy Europejskiego Banku Centralnego) | Kursy walutowe | Kody walut i daty |
+| OpenFIGI | Import pliku od brokera | Numery ISIN z tego pliku |
+| Trading 212 | Tylko jeśli połączysz swoje konto | Twój klucz API i sekret. Aplikacja pobiera twoje raporty transakcji. |
+| Interactive Brokers | Tylko jeśli połączysz swoje konto | Twój token Flex i Query ID. Aplikacja pobiera twój wyciąg Flex. |
+
+Jak każda strona internetowa, usługi te widzą adres IP twojego urządzenia i mogą rejestrować zapytania zgodnie z własnymi politykami prywatności. Aplikacja nigdy nie wysyła im twojego imienia i nazwiska, adresu e-mail ani żadnego identyfikatora urządzenia. Dane pobrane przez aplikację od twojego brokera są przechowywane wyłącznie w sposób opisany powyżej.
+
+## Czego nie robię
+
+- Nie zbieram, nie sprzedaję i nie udostępniam twoich danych.
+- Nie używam narzędzi reklamowych, analitycznych ani śledzących ani żadnego kodu stron trzecich, który wysyła dane swojemu twórcy.
+- Nie łączę twoich danych z twoją tożsamością i nie śledzę cię w aplikacjach ani na stronach internetowych innych firm.
+
+Jeśli w ustawieniach iOS włączono opcję „Udostępniaj twórcom aplikacji”, Apple może przesyłać mi anonimowe raporty o awariach i statystyki użytkowania. Apple kontroluje to udostępnianie, a możesz je wyłączyć w Ustawienia → Prywatność i ochrona → Analityka i ulepszenia.
+
+## Twoje wybory
+
+- **Usuń dane w aplikacji**, usuwając pozycje lub transakcje. Usunięcie aplikacji usuwa wszystko, co przechowywała na twoim urządzeniu.
+- **Wyłącz synchronizację iCloud** w Ustawieniach aplikacji. Aby usunąć dane, które są już w iCloud, przejdź do Ustawienia iOS → [twoje imię i nazwisko] → iCloud → Zarządzaj miejscem na koncie.
+- **Usuń klucz API**, czyszcząc jego pole w Ustawieniach aplikacji.
+
+## Dzieci
+
+Aplikacja nie jest skierowana do dzieci.
+
+## Twoje prawa
+
+Na mocy RODO i podobnych przepisów przysługują ci prawa do twoich danych osobowych: prawo dostępu do nich, ich sprostowania, usunięcia oraz uzyskania ich kopii. Ponieważ nie przechowuję żadnych twoich danych, nie mam czego przekazać ani usunąć: wszystkie znajdują się na twoim urządzeniu i na twoim koncie iCloud, gdzie masz nad nimi kontrolę. W przypadku danych przechowywanych przez wymienione wyżej usługi skontaktuj się z nimi bezpośrednio. Możesz też złożyć skargę do organu ochrony danych w kraju zamieszkania lub do organu w Austrii, gdzie mam siedzibę: [Datenschutzbehörde](https://www.dsb.gv.at) (austriacki organ ochrony danych osobowych).
+
+## Zmiany niniejszej polityki
+
+Jeśli ta polityka się zmieni, zaktualizuję tę stronę i datę na górze. Jeśli zmiana będzie istotna, wspomnę o niej również w informacjach o wersji aplikacji.
+
+## Kontakt
 
 moonfolio.support@gmail.com
