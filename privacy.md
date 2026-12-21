@@ -30,7 +30,7 @@ The app connects directly from your device to these services. Nothing passes thr
 
 | Service | When | What the app sends |
 |---|---|---|
-| Yahoo Finance | Prices, price history, stock splits, and search for stocks, ETFs and funds | Symbols, and the text you type in the search |
+| Yahoo Finance | Prices, price history, stock splits, and search for stocks, ETFs and funds | Symbols, names of cryptocurrencies, and the text you type in the search |
 | EODHD | Only if you choose it as your price source | Symbols and your EODHD key |
 | CoinGecko | Crypto prices and crypto search | Coin identifiers, currencies, the text you type in the search, and your key if you added one |
 | Frankfurter (European Central Bank rates) | Exchange rates | Currency codes and dates |
@@ -106,7 +106,7 @@ La app se conecta directamente desde tu dispositivo a estos servicios. Nada pasa
 
 | Servicio | Cuándo | Qué envía la app |
 |---|---|---|
-| Yahoo Finance | Precios, histórico de precios, splits y búsqueda de acciones, ETF y fondos | Símbolos y el texto que escribes en la búsqueda |
+| Yahoo Finance | Precios, histórico de precios, splits y búsqueda de acciones, ETF y fondos | Símbolos, nombres de criptomonedas y el texto que escribes en la búsqueda |
 | EODHD | Solo si lo eliges como fuente de precios | Símbolos y tu clave de EODHD |
 | CoinGecko | Precios y búsqueda de criptomonedas | Identificadores de monedas, divisas, el texto que escribes en la búsqueda y tu clave si añadiste una |
 | Frankfurter (tipos del Banco Central Europeo) | Tipos de cambio | Códigos de divisa y fechas |
@@ -182,7 +182,7 @@ Die App verbindet sich direkt von deinem Gerät aus mit diesen Diensten. Nichts 
 
 | Dienst | Wann | Was die App sendet |
 |---|---|---|
-| Yahoo Finance | Kurse, Kursverlauf, Aktiensplits sowie Suche nach Aktien, ETFs und Fonds | Symbole und den Text, den du in die Suche eingibst |
+| Yahoo Finance | Kurse, Kursverlauf, Aktiensplits sowie Suche nach Aktien, ETFs und Fonds | Symbole, Namen von Kryptowährungen und den Text, den du in die Suche eingibst |
 | EODHD | Nur wenn du es als Kursquelle auswählst | Symbole und deinen EODHD-Schlüssel |
 | CoinGecko | Krypto-Kurse und Krypto-Suche | Coin-Kennungen, Währungen, den Text, den du in die Suche eingibst, und deinen Schlüssel, falls du einen hinzugefügt hast |
 | Frankfurter (Kurse der Europäischen Zentralbank) | Wechselkurse | Währungscodes und Datumsangaben |
@@ -258,7 +258,7 @@ L'app se connecte directement depuis votre appareil à ces services. Rien ne pas
 
 | Service | Quand | Ce que l'app envoie |
 |---|---|---|
-| Yahoo Finance | Cours, historique des cours, divisions d'actions, et recherche d'actions, d'ETF et de fonds | Les symboles, et le texte que vous saisissez dans la recherche |
+| Yahoo Finance | Cours, historique des cours, divisions d'actions, et recherche d'actions, d'ETF et de fonds | Les symboles, les noms de cryptomonnaies et le texte que vous saisissez dans la recherche |
 | EODHD | Uniquement si vous le choisissez comme source de cours | Les symboles et votre clé EODHD |
 | CoinGecko | Cours des cryptomonnaies et recherche de cryptomonnaies | Les identifiants des cryptomonnaies, les devises, le texte que vous saisissez dans la recherche, et votre clé si vous en avez ajouté une |
 | Frankfurter (taux de la Banque centrale européenne) | Taux de change | Les codes de devise et les dates |
@@ -334,7 +334,7 @@ L'app si connette direttamente dal tuo dispositivo a questi servizi. Nulla passa
 
 | Servizio | Quando | Che cosa invia l'app |
 |---|---|---|
-| Yahoo Finance | Prezzi, storico dei prezzi, frazionamenti azionari e ricerca di azioni, ETF e fondi | Simboli e il testo che digiti nella ricerca |
+| Yahoo Finance | Prezzi, storico dei prezzi, frazionamenti azionari e ricerca di azioni, ETF e fondi | Simboli, nomi delle criptovalute e il testo che digiti nella ricerca |
 | EODHD | Solo se lo scegli come fonte dei prezzi | Simboli e la tua chiave EODHD |
 | CoinGecko | Prezzi delle criptovalute e ricerca di criptovalute | Identificativi delle monete, valute, il testo che digiti nella ricerca e la tua chiave, se ne hai aggiunta una |
 | Frankfurter (tassi della Banca centrale europea) | Tassi di cambio | Codici delle valute e date |
@@ -410,7 +410,7 @@ A app liga-se diretamente do seu dispositivo a estes serviços. Nada passa por u
 
 | Serviço | Quando | O que a app envia |
 |---|---|---|
-| Yahoo Finance | Preços, histórico de preços, desdobramentos de ações e pesquisa de ações, ETF e fundos | Símbolos e o texto que escreve na pesquisa |
+| Yahoo Finance | Preços, histórico de preços, desdobramentos de ações e pesquisa de ações, ETF e fundos | Símbolos, nomes de criptomoedas e o texto que escreve na pesquisa |
 | EODHD | Apenas se a escolher como fonte de preços | Símbolos e a sua chave da EODHD |
 | CoinGecko | Preços e pesquisa de criptomoedas | Identificadores das criptomoedas, moedas, o texto que escreve na pesquisa e a sua chave, se tiver adicionado uma |
 | Frankfurter (taxas do Banco Central Europeu) | Taxas de câmbio | Códigos de moeda e datas |
@@ -486,7 +486,7 @@ Az app közvetlenül az Ön eszközéről csatlakozik ezekhez a szolgáltatások
 
 | Szolgáltatás | Mikor | Mit küld az app |
 |---|---|---|
-| Yahoo Finance | Árfolyamok, árfolyam-előzmények, részvénysplitek, valamint részvények, ETF-ek és alapok keresése | Szimbólumok és a keresőbe beírt szöveg |
+| Yahoo Finance | Árfolyamok, árfolyam-előzmények, részvénysplitek, valamint részvények, ETF-ek és alapok keresése | Szimbólumok, kriptovaluták nevei és a keresőbe beírt szöveg |
 | EODHD | Csak ha ezt választja árfolyamforrásként | Szimbólumok és az Ön EODHD-kulcsa |
 | CoinGecko | Kriptoárfolyamok és kriptokeresés | Coin-azonosítók, pénznemek, a keresőbe beírt szöveg, valamint az Ön kulcsa, ha megadott egyet |
 | Frankfurter (az Európai Központi Bank árfolyamai) | Devizaárfolyamok | Pénznemkódok és dátumok |
@@ -562,7 +562,7 @@ Aplikace se k těmto službám připojuje přímo z vašeho zařízení. Nic nep
 
 | Služba | Kdy | Co aplikace odesílá |
 |---|---|---|
-| Yahoo Finance | Ceny, historie cen, splity akcií a vyhledávání akcií, ETF a fondů | Symboly a text, který zadáte do vyhledávání |
+| Yahoo Finance | Ceny, historie cen, splity akcií a vyhledávání akcií, ETF a fondů | Symboly, názvy kryptoměn a text, který zadáte do vyhledávání |
 | EODHD | Pouze pokud ji zvolíte jako zdroj cen | Symboly a váš klíč EODHD |
 | CoinGecko | Ceny kryptoměn a vyhledávání kryptoměn | Identifikátory kryptoměn, měny, text, který zadáte do vyhledávání, a váš klíč, pokud jste ho přidali |
 | Frankfurter (kurzy Evropské centrální banky) | Směnné kurzy | Kódy měn a data |
@@ -638,7 +638,7 @@ Apka sa k týmto službám pripája priamo z vášho zariadenia. Nič neprechád
 
 | Služba | Kedy | Čo apka odosiela |
 |---|---|---|
-| Yahoo Finance | Ceny, história cien, splity akcií a vyhľadávanie akcií, ETF a fondov | Symboly a text, ktorý zadáte do vyhľadávania |
+| Yahoo Finance | Ceny, história cien, splity akcií a vyhľadávanie akcií, ETF a fondov | Symboly, názvy kryptomien a text, ktorý zadáte do vyhľadávania |
 | EODHD | Iba ak si ju zvolíte ako zdroj cien | Symboly a váš kľúč EODHD |
 | CoinGecko | Ceny kryptomien a vyhľadávanie kryptomien | Identifikátory mincí, meny, text, ktorý zadáte do vyhľadávania, a váš kľúč, ak ste ho pridali |
 | Frankfurter (kurzy Európskej centrálnej banky) | Výmenné kurzy | Kódy mien a dátumy |
@@ -714,7 +714,7 @@ Aplikacja łączy się z tymi usługami bezpośrednio z twojego urządzenia. Nic
 
 | Usługa | Kiedy | Co wysyła aplikacja |
 |---|---|---|
-| Yahoo Finance | Ceny, historia cen, splity akcji oraz wyszukiwanie akcji, ETF-ów i funduszy | Symbole oraz tekst wpisany w wyszukiwarce |
+| Yahoo Finance | Ceny, historia cen, splity akcji oraz wyszukiwanie akcji, ETF-ów i funduszy | Symbole, nazwy kryptowalut oraz tekst wpisany w wyszukiwarce |
 | EODHD | Tylko jeśli wybierzesz ją jako źródło cen | Symbole i twój klucz EODHD |
 | CoinGecko | Ceny kryptowalut i wyszukiwanie kryptowalut | Identyfikatory kryptowalut, waluty, tekst wpisany w wyszukiwarce oraz twój klucz, jeśli go dodasz |
 | Frankfurter (kursy Europejskiego Banku Centralnego) | Kursy walutowe | Kody walut i daty |
